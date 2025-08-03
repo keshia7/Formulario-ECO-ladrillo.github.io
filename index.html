@@ -1,0 +1,141 @@
+
+<html>
+<head>
+    <title>Formulario</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #8FBC8F;
+    }
+
+    .wrapper {
+      display: flex;
+      max-width: 900px;
+      margin: 50px auto;
+      background-color: white;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .image-side {
+      background-color: #EEE8AA;
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .image-side img {
+      max-width: 400PX;
+      height: 600PX;
+      border-radius: 10px;
+    }
+
+    .form-container {
+      flex: 2;
+      background-color: #3CB371;
+      padding: 30px;
+      box-sizing: border-box;
+    }
+
+    .form-container h2 {
+      margin-top: 0;
+      color: #333333f5;
+    }
+
+    label {
+      display: block;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    input[type="file"] {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .radio-group {
+      display: flex;
+      gap: 10px;
+      margin-top: 5px;
+    }
+
+    .radio-group label {
+      font-weight: normal;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    .back-btn {
+      background-color: #ffffff;
+      color: #333;
+      margin-right: 10px;
+    }
+
+    .next-btn {
+      background-color: #7e6e8d;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+    <!-- Imagen a la izquierda -->
+    <div class="image-side">
+      <img src=ecoladrillo.WEBP >
+    </div>
+
+    <!-- Formulario -->
+    <div class="form-container">
+      <h1>Eco-ladrillos</h1>
+
+      <form action="#" method="post">
+        <label for="name">Fecha de producción</label>
+        <input type="date" id="name" name="fecha"  required>
+
+    
+
+        <label for="Cantidad">Cantidad de ladrillos</label>
+        <input type="number" id="Cantidad" name="cantidad"  required>
+
+        <label for="tipos">Tipos de plasticos</label>
+        <input type="text" id="tipos" name="platico" required>
+
+        <label for="Cantidad">Peso del plastico</label>
+        <input type="number" id="Cantidad" name="peso"  required><span>Kg</span>
+
+        <label for="color">Color de ladrillos</label>
+        <input type="text" id="color" name="color" required>
+
+        <label for="nombre">Responsable</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+         <label for="Cantidad">Costo aproximado</label>
+        <input type="number" id="Cantidad" name="cantidad"  required><span>$</span>
+        
+        <div>
+        <input type="submit" value="Enviar" style="margin-top: 20px;">
+        <input type="submit" value="Borrar" style="margin-top: 20px;">
+        <input type="submit" value="Nuevo" style="margin-top: 20px;">
+      </div>
+
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
